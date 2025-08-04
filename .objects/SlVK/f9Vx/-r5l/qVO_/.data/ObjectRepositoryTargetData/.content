@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JD4-xH_VPUKjGYi1iye-NQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" DesignTimeRectangle="1551, 325, 162, 30" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='*' tag='BUTTON' type='button' class='multiselect dropdown-toggle btn btn-default' check:text='14518 selecionados' /&gt;" Guid="921bb819-8627-4aac-ad59-d6f9d78c0304" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="FuzzySelector" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e6531e3c-f4b1-4ac8-b73c-88b6f7e2967e" CvTextArea="1549, 302, 96, 16" CvTextArgument="Cidades Origem" CvType="Text" DesignTimeRectangle="1551, 300, 162, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Cidades Origem' tag='LABEL' type='' class='' check:innerText='Cidades Origem' /&gt;" Guid="b4220d81-5313-4ffa-bb95-a6852f838625" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6dd073b980c13fda5d2a814c56306061.png" xmlns="">0iYNyE6pKg0SN1f34gyiEoQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

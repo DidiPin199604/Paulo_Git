@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u2vLQCbdck6gNv9gq3R-Tw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/Painel/modulo_admin" CVScreenId="b2f4612b-e72d-46ff-add7-e299b0c23ede" CvTextArea="317, 150, 65, 16" CvTextArgument="BuonnySat" CvType="Text" DesignTimeRectangle="309, 139, 81, 40" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='BuonnySat' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='BuonnySat' tag='A' type='' class='' check:innerText='BuonnySat' /&gt;" Guid="70a7a3f9-d2c9-4863-90f7-1005ae0d7f28" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Módulo Admin - Buonny' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="af9f228c7d797c7e9a0c3c3f4ed073c6.png" xmlns="">0_K-q3wP5-U-15lCMq_g6Uw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

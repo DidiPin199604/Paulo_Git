@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="roplVtEpQU-hJBVVCEVhlw" Reference="LjHSvHdIREOC07s4vvSpTQ/9GOZUpqyvUKkZ-Un8XlcIQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/clientes/clientes_configuracoes" CVScreenId="c6175639-5d37-4cf2-9fed-61a73b65bfe5" CvElementArea="1176, 554, 20, 19" CvType="Icon" DesignTimeRectangle="1179, 557, 14, 14" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='A' aaname='Configuração do Cliente' /&gt;" Guid="b04ad477-1f49-4a34-804c-78e121ed5a2f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADZSURBVDhP1dI9DkRAGMbxvYZSIxQqpxAFd9BxA604DbfQcwAVBxgfF3g2r4R4Z1i7E80W/0Tk8QsTLyEEnuhPob7vEYYhDMNYy/Nc2XwFRVEE13URBAHqusY0TcrmFqK3IcTzPBRFgXEc9/vH3S00DMOKULZto6qq9dPo+ri7hdI03SHKNE1YlgXf99nuI5QkCRzHYRAVxzGapmHbS0hGsixD27boug7zPO9ntXUKnSHbwzKwpUBXiLyTY5AuQjFIF6EYVJalFkIxiH79ZVl+RijlsHV7CBJ4A4yxWkUuh8l8AAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Parametrização GR - Buonny' /&gt;" SearchSteps="Selector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1140, 546, 92, 36" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl class='pagination-centered' type='' tag='TD' aaname='                                                                 ' /&gt;" Guid="8a71fc6a-8e46-48af-9b89-11539675a41f" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="2" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="d314ead572a63a745cb171c5097d8a7f.png" xmlns="">0o03rAKqnZEehxjGYqFf8kg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

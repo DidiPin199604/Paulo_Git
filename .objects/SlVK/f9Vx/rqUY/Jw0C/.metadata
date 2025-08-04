@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BuonnySat",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Jw0Cw2yInku-yJUDPF6SxQ",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/Jw0Cw2yInku-yJUDPF6SxQ",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/rqUYh209t0u3XvB-Ycdd9g",
+  "Created": "2025-05-20T16:21:07.2279343Z",
+  "Updated": "2025-05-20T16:21:07.2279343Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

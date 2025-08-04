@@ -1,0 +1,183 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="InserirCidades" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="Linha_Bounny_num" Type="InOutArgument(x:String)" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="1889,851" sap2010:WorkflowViewState.IdRef="Sequence_10">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Inserir Cidades" sap:VirtualizedContainerService.HintSize="518,828" sap2010:WorkflowViewState.IdRef="Sequence_9">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Parametrização GR - Buonny" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,745" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="565d0c5f-9b9e-4678-a33b-c6ce3700bdb7" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,505" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="5" DisplayName="Click 'TD'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,225" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="565d0c5f-9b9e-4678-a33b-c6ce3700bdb7" Version="V4">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="portal.buonny.com.br/portal/clientes/clientes_configuracoes" CVScreenId="c6175639-5d37-4cf2-9fed-61a73b65bfe5" ContentHash="roplVtEpQU-hJBVVCEVhlw" CvElementArea="1176, 554, 20, 19" CvType="Icon" DesignTimeRectangle="1179, 557, 14, 14" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='A' aaname='Configuração do Cliente' /&gt;" Guid="b04ad477-1f49-4a34-804c-78e121ed5a2f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADZSURBVDhP1dI9DkRAGMbxvYZSIxQqpxAFd9BxA604DbfQcwAVBxgfF3g2r4R4Z1i7E80W/0Tk8QsTLyEEnuhPob7vEYYhDMNYy/Nc2XwFRVEE13URBAHqusY0TcrmFqK3IcTzPBRFgXEc9/vH3S00DMOKULZto6qq9dPo+ri7hdI03SHKNE1YlgXf99nuI5QkCRzHYRAVxzGapmHbS0hGsixD27boug7zPO9ntXUKnSHbwzKwpUBXiLyTY5AuQjFIF6EYVJalFkIxiH79ZVl+RijlsHV7CBJ4A4yxWkUuh8l8AAAAAElFTkSuQmCC" InformativeScreenshot="d314ead572a63a745cb171c5097d8a7f.png" Reference="LjHSvHdIREOC07s4vvSpTQ/9GOZUpqyvUKkZ-Un8XlcIQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Parametrização GR - Buonny' /&gt;" SearchSteps="Selector, CV" Version="V5" Visibility="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1140, 546, 92, 36" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl class='pagination-centered' type='' tag='TD' aaname='                                                                 ' /&gt;" Guid="8a71fc6a-8e46-48af-9b89-11539675a41f" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset X="2" />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="40" DisplayName="Click 'TD'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="565d0c5f-9b9e-4678-a33b-c6ce3700bdb7" Version="V4">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="portal.buonny.com.br/portal/Clientes/editar_configuracao/70084/11621220" CVScreenId="51179772-9938-4ff5-8e40-bedd9834e6f9" ContentHash="ETtw8CYGV0WdIAAo1_w5mw" DesignTimeRectangle="1157, 696, 14, 14" DesignTimeScaleFactor="1" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='regras-aceite-sm' tag='TABLE' /&gt;&lt;webctrl tag='A' rowName='{0}' idx='1' /&gt;&quot;, Linha_Bounny_num)]" Guid="9f02f108-624a-4194-9605-7c641a37e039" InformativeScreenshot="dbb3e1a10dc43ebc505420ac872b54f4.png" Reference="LjHSvHdIREOC07s4vvSpTQ/JVyWEnxhM0KgH63INNH8hQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Configuração de Cliente - Buonny' /&gt;" SearchSteps="Selector" Version="V5" Visibility="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="1149, 816, 30, 57" FuzzySelectorArgument="&lt;webctrl id='regras-aceite-sm' tag='TABLE' /&gt;&lt;webctrl class='action-icon' type='' tag='TD' aaname='' /&gt;" Guid="564d9644-8dba-4860-bc93-9493e6de289d" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="3, 10, 1294, 1039" BrowserType="Chrome" ContentHash="J6X3u1eSzEuRWu8WQlWL2A" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAgCAYAAACVU7GwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJ3SURBVFhHzddNiE5RHMfxGRKJlHd5yTQLKUNhL3bKS2xEwsrGwk4WklJjMVhYeFlJFKFE2Eh5KYVIhJJm4a3xNmHGyxDX9/d0zjidzpnn3nOv5ll8uvc5z7n/85/7nDn/c5qyLGs4wcbB9u9mV9QavMUHfEykZ9/hHjowC83oH6doUpuQVegPlOAWDENtnKJJbcAvKOAVnC3oMl7DT072YChKJTXTtBW1GG+gGM/wytz/huI3l0lqnmlLcQiKcRHL8cJ8vo9FZZJqM21FjcAFKIamgObSVvP5G46mJKXXrABLMAGTcpqIFmju9EExdmMIxuOnaXuSJ6lR2Ihr+AI9KD34VJD7/GPYt6239RJq766X1Gxchw1Uha/Q3NGEt+OMxGfo+66BkpqBp6ajPMAx7E20D+1Yj9Gw48hSaAxNjauxpKbilOkohzEdbqCq6C3dhMbRUrE5ltR2vDcdz0OT0Q9Whck4AfvHH8TYWFJ3oBIgC+EHc83BMqzEipzWYT8ewiZ0G+PQn4eflOqROuo6XB09KqCroORVYDV5tcbomscP2GTkBqahFj8lKdWnHbBrjXxHaPCYpKTcn2+BOjrWohcK1oUD0JYm9DPFJP18/kSvVW9oIbX/KfreXWtSFJroWhJOmo5yBCoFc2G3HtvgD5Ii95Ig/uJ5F7dg59IZhBbJmNKLp9VwZcaKFWTdh4ruQCopyL6G2bq4VkNbFj2sVTzUp57KN3maY51QgHOmLUWl22G96uNQAC2sOreNQahvTOUHB2nFcyiQPMIlnEboWOX6L0csaz7cEpFKb7v0YdQ1BTuh47eO493mWk/asb2RBBsHV9b0F7STNX1MaB0FAAAAAElFTkSuQmCC" InformativeScreenshot="fdfa59679d3ab20f1a8fd317f766b0dd.jpg" Reference="LjHSvHdIREOC07s4vvSpTQ/9RT3ue5br0KExNfiQGepaw" Selector="&lt;html app='chrome.exe' title='Parametrização GR - Buonny' /&gt;" Url="https://portal.buonny.com.br/portal/clientes/clientes_configuracoes" Version="V2" />
+        </uix:NApplicationCard.TargetApp>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

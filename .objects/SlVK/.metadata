@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Browser",
+  "Type": "App",
+  "Id": "SlVKOY8ZpkuC5bS74r3tzw",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/SlVKOY8ZpkuC5bS74r3tzw",
+  "Created": "2025-04-29T20:09:20.5075139Z",
+  "Updated": "2025-04-29T20:09:20.5075139Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

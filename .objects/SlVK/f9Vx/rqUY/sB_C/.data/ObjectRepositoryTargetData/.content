@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Euwh95fs4EONjmJIdLbxiA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/clientes/clientes_configuracoes" CVScreenId="84e57ff9-66db-4674-9b51-4a59c60a5fe7" CvElementArea="70, 281, 70, 32" CvType="InputBox" DesignTimeRectangle="71, 282, 68, 30" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ClienteCodigo' tag='INPUT' type='text' class='input-mini' placeholder='Código' aaname='' /&gt;" Guid="c0f80e7c-aa4e-4c62-a79c-680c861cda50" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Parametrização GR - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9e41225414e09899fdf630d818036b4d.png" xmlns="">0BTdPRcyvq0GFg_eEfLDJrA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Lrl8oq1xv0yKJVMS-cX2Ug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" DesignTimeRectangle="1551, 377, 75, 30" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Todos' tag='BUTTON' type='button' class='multiselect dropdown-toggle btn btn-default' check:innerText='Todos' /&gt;" Guid="96a9b109-3995-4f8e-8531-9e91a2f3f3cf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="FuzzySelector" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fcf7252383cec0a89de49d5fc76a3192.png" xmlns="">0l3C44xSq-Ei4iTkBHx3Fjw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

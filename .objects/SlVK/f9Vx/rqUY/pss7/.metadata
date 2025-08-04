@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ENTRAR(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pss7WQPEO0OXgmVb-Wf1HA",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/pss7WQPEO0OXgmVb-Wf1HA",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/rqUYh209t0u3XvB-Ycdd9g",
+  "Created": "2025-05-20T16:25:09.8297107Z",
+  "Updated": "2025-05-20T16:25:09.8297107Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NYJu8XayAkuh4GGWhAOGaQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" CVScreenId="0887e3bf-9e9a-4e93-8895-25cc1c4d85d3" CvTextArea="695, 234, 104, 16" CvTextArgument="Usuário alteração:" CvType="Text" DesignTimeRectangle="694, 234, 106, 16" DesignTimeScaleFactor="1" ElementType="Text" Guid="320b9dd3-ee05-4dc7-9304-7547a122bcb4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0887e3bf-9e9a-4e93-8895-25cc1c4d85d3" CvTextArea="801, 235, 99, 12" CvTextArgument="PAULO.ALCACIS" CvType="Text" DesignTimeRectangle="802, 235, 99, 12" ElementType="Text" Guid="89f3d8fd-8bd6-4176-832c-ab642b904934" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="11e84abdd0aef44dc4d77b1391f2a396.png" xmlns="">0RZm-fN8pRU2-WkQftLrHZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

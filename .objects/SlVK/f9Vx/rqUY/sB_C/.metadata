@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT ClienteCodigo",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "sB_C_MzmAk6AZfeIkbxjAQ",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/sB_C_MzmAk6AZfeIkbxjAQ",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/rqUYh209t0u3XvB-Ycdd9g",
+  "Created": "2025-05-20T16:22:52.9356899Z",
+  "Updated": "2025-05-20T16:22:52.9356899Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

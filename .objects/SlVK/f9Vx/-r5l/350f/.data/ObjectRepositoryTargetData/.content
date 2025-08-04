@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YE5mzdZ3sUey2VOf2AD_KA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" CVScreenId="724a9f01-8e5d-463a-83c4-27697e219248" CvElementArea="715, 969, 67, 33" CvTextArea="727, 978, 43, 13" CvTextArgument="Salvar" CvType="Button" DesignTimeRectangle="716, 970, 65, 30" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='submit' class='btn btn-success' aaname='Salvar' check:text='Salvar' /&gt;" Guid="c05619e4-d750-4c40-a9d5-f1dad446b272" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="724a9f01-8e5d-463a-83c4-27697e219248" CvElementArea="783, 969, 86, 33" CvTextArea="796, 978, 59, 13" CvTextArgument="Cancelar" CvType="Button" DesignTimeRectangle="785, 970, 82, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='btn' parentid='TRacsRegraAceiteSmEditarForm' tag='A' type='' aaname='Cancelar' check:innerText='Cancelar' /&gt;" Guid="cb0c6f1f-15f7-401d-8fb8-7228a00c38a4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9dd04d379fa40333982c0b3f16e968ae.png" xmlns="">0oIc6XpnU5Ui4UFT3uGeqaQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

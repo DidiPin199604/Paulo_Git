@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Configuração de Cliente - Buonny",
+  "Type": "Screen",
+  "Id": "-r5lylqPTEyu_cneIh9pLg",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/-r5lylqPTEyu_cneIh9pLg",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/f9VxAKb6lkC7KH0VmzjTUw",
+  "Created": "2025-05-20T16:34:41.9025996Z",
+  "Updated": "2025-05-20T16:34:41.9025996Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

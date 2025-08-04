@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5C3BTTNnKUCZkNZj9W2suw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" CVScreenId="f8899a0b-e599-4e9e-be04-db4122ed4396" CvElementArea="1571, 399, 16, 16" CvType="CheckBox" DesignTimeRectangle="1572, 400, 13, 13" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl class='' tag='INPUT' type='checkbox' aaname='' /&gt;" Guid="ce89e8d4-91c6-4705-b0a7-b9c048fd93bf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f8899a0b-e599-4e9e-be04-db4122ed4396" CvElementArea="1571, 399, 16, 16" CvTextArea="1590, 398, 81, 13" CvTextArgument="Marcar Todos" CvType="CheckBox" DesignTimeRectangle="1572, 396, 393, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname=' Marcar Todos' class='checkbox' type='' tag='LABEL' check:innerText='Marcar Todos' /&gt;" Guid="2d056468-9158-468a-afa4-f058d197b1b3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c67406c056a94e29fe0c56589aa1d7d7.png" xmlns="">0OeSzwfle5EuqcNSb_fRPsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

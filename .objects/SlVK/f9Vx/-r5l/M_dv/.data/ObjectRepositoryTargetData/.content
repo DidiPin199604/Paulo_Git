@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-0Fh917g4EaoVhd6CF-o-w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" CVScreenId="76bad246-877e-4f4f-9455-38ef1406587b" CvElementArea="1555, 414, 398, 32" CvType="InputBox" DesignTimeRectangle="1556, 415, 398, 30" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl class='form-control multiselect-search' placeholder='Procurar' tag='INPUT' type='text' aaname='' /&gt;" Guid="a815eadc-cc08-4329-8484-9b2c90d5fdeb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9df29fcc240c278b7da0941468d56268.png" xmlns="">0IVMsdhnRFUa-7nFpXV2fng</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

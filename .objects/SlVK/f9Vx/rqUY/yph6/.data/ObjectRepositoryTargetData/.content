@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E-OtfUet0kuVg-FBorm-Eg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal" CVScreenId="9999cb91-7f79-427c-8e7f-e8eeee5c0020" CvElementArea="2040, 414, 371, 47" CvTextArea="2198, 430, 55, 13" CvTextArgument="ENTRAR" CvType="Button" DesignTimeRectangle="2051, 425, 350, 25" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='' aaname='ENTRAR' check:innerText='ENTRAR' /&gt;" Guid="5a15cdea-c1b6-49b1-9245-f844812e271c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d54891253edb9c3f4bc5a3233f1deb50.png" xmlns="">0LsawitGjSECbptD9HIwQSw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

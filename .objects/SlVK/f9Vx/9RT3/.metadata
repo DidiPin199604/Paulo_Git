@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Parametrização GR - Buonny",
+  "Type": "Screen",
+  "Id": "9RT3ue5br0KExNfiQGepaw",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/9RT3ue5br0KExNfiQGepaw",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/f9VxAKb6lkC7KH0VmzjTUw",
+  "Created": "2025-05-20T16:31:56.8671497Z",
+  "Updated": "2025-05-20T16:31:56.8671497Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

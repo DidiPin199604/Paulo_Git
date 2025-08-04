@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Checkbox",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "khQ-gQJmg0m6njiNAG40Sg",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/khQ-gQJmg0m6njiNAG40Sg",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/-r5lylqPTEyu_cneIh9pLg",
+  "Created": "2025-05-20T18:13:34.7473412Z",
+  "Updated": "2025-05-20T18:13:34.7473412Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

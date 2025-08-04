@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="nIAvesIu4kG5PvJX9UO6nw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 2576, 1048" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAgCAYAAACVU7GwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJ3SURBVFhHzddNiE5RHMfxGRKJlHd5yTQLKUNhL3bKS2xEwsrGwk4WklJjMVhYeFlJFKFE2Eh5KYVIhJJm4a3xNmHGyxDX9/d0zjidzpnn3nOv5ll8uvc5z7n/85/7nDn/c5qyLGs4wcbB9u9mV9QavMUHfEykZ9/hHjowC83oH6doUpuQVegPlOAWDENtnKJJbcAvKOAVnC3oMl7DT072YChKJTXTtBW1GG+gGM/wytz/huI3l0lqnmlLcQiKcRHL8cJ8vo9FZZJqM21FjcAFKIamgObSVvP5G46mJKXXrABLMAGTcpqIFmju9EExdmMIxuOnaXuSJ6lR2Ihr+AI9KD34VJD7/GPYt6239RJq766X1Gxchw1Uha/Q3NGEt+OMxGfo+66BkpqBp6ajPMAx7E20D+1Yj9Gw48hSaAxNjauxpKbilOkohzEdbqCq6C3dhMbRUrE5ltR2vDcdz0OT0Q9Whck4AfvHH8TYWFJ3oBIgC+EHc83BMqzEipzWYT8ewiZ0G+PQn4eflOqROuo6XB09KqCroORVYDV5tcbomscP2GTkBqahFj8lKdWnHbBrjXxHaPCYpKTcn2+BOjrWohcK1oUD0JYm9DPFJP18/kSvVW9oIbX/KfreXWtSFJroWhJOmo5yBCoFc2G3HtvgD5Ii95Ig/uJ5F7dg59IZhBbJmNKLp9VwZcaKFWTdh4ruQCopyL6G2bq4VkNbFj2sVTzUp57KN3maY51QgHOmLUWl22G96uNQAC2sOreNQahvTOUHB2nFcyiQPMIlnEboWOX6L0csaz7cEpFKb7v0YdQ1BTuh47eO493mWk/asb2RBBsHV9b0F7STNX1MaB0FAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Regras Aceite Sm - Buonny' /&gt;" Url="https://portal.buonny.com.br/portal/regras_aceite_sm/editar/148564/178751375" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="a10756f3e8c969d6b7b9f7be0a5a87d4.jpg" xmlns="">0P7U9Mf_ty0-uHAD3MdREIQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

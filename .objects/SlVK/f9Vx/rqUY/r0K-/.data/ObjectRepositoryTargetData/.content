@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XzfomVxW1UedaErX_x86TQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal" CVScreenId="9999cb91-7f79-427c-8e7f-e8eeee5c0020" CvElementArea="2039, 243, 373, 48" CvType="InputBox" DesignTimeRectangle="2041, 245, 370, 45" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='usuario' tag='INPUT' type='text' class='' placeholder=' Usuário' aaname='' /&gt;" Guid="d992d468-694e-4cce-96cd-2c5668c75ec2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal - Buonny' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5e423df30992019911c01f01ef67fbfb.png" xmlns="">0udkcSZQ4kk2yf2xSJ-0kGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

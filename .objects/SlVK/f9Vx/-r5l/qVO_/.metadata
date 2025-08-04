@@ -1,0 +1,14 @@
+﻿{
+  "Name": "14518 selecionados",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "qVO_P9Gd0USpRZ8rzZ2aUg",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/qVO_P9Gd0USpRZ8rzZ2aUg",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/-r5lylqPTEyu_cneIh9pLg",
+  "Created": "2025-05-20T18:12:55.8620644Z",
+  "Updated": "2025-05-20T18:12:55.8620644Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

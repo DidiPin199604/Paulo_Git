@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Todos",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "aMIpeQmrJUqMVHNYrQKYlA",
+  "Reference": "LjHSvHdIREOC07s4vvSpTQ/aMIpeQmrJUqMVHNYrQKYlA",
+  "ParentRef": "LjHSvHdIREOC07s4vvSpTQ/-r5lylqPTEyu_cneIh9pLg",
+  "Created": "2025-05-20T16:58:47.377646Z",
+  "Updated": "2025-05-20T16:58:47.377646Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

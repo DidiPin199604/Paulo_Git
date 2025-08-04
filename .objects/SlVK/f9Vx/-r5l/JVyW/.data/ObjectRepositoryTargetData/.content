@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ETtw8CYGV0WdIAAo1_w5mw" Reference="LjHSvHdIREOC07s4vvSpTQ/JVyWEnxhM0KgH63INNH8hQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.buonny.com.br/portal/Clientes/editar_configuracao/70084/11621220" CVScreenId="51179772-9938-4ff5-8e40-bedd9834e6f9" DesignTimeRectangle="1157, 696, 14, 14" DesignTimeScaleFactor="1" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='regras-aceite-sm' tag='TABLE' /&gt;&lt;webctrl tag='A' rowName='{0}' idx='1' /&gt;&quot;, Linha_Bounny_num)]" Guid="9f02f108-624a-4194-9605-7c641a37e039" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Configuração de Cliente - Buonny' /&gt;" SearchSteps="Selector" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="1149, 816, 30, 57" FuzzySelectorArgument="&lt;webctrl id='regras-aceite-sm' tag='TABLE' /&gt;&lt;webctrl class='action-icon' type='' tag='TD' aaname='' /&gt;" Guid="564d9644-8dba-4860-bc93-9493e6de289d" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dbb3e1a10dc43ebc505420ac872b54f4.png" xmlns="">0KyCjwmyb70S4wGUQ47GubQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="Linha_Bounny_num" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
